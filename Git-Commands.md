@@ -1,7 +1,7 @@
 For getting a fork of this project:
 
 * goto github website and login
-* goto cycl0ne's repository (https://github.com/cycl0ne/poweros_raspi) in github website
+* goto cycl0ne's repository (https://github.com/cycl0ne/poweros_x86) in github website
 * click on Fork.
 * https://github.com/[you]/poweros_x86.git gets created.
 * now goto working folder in your PC
