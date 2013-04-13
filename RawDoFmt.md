@@ -123,10 +123,12 @@ EXAMPLE
 	int main()
 	{
 		char buffer [50];
-		int m = -5;
+		int m = 10;
+		int n = 5;
+		int k = -6;
 
-		mysprintf (buffer, "%010d", m);
-		mysprintf (buffer, "%*.*s", n, m, "srinivas");
+		mysprintf (buffer, "%010d", k);
+		mysprintf (buffer, "%*.*s", m, n, "srinivas");
 
 		return 0;
 	}
