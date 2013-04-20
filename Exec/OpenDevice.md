@@ -32,7 +32,7 @@ SEE ALSO
 	[[CloseDevice]], [[AddDevice]], [[RemDevice]]
 
 EXAMPLE
-
+```CLexer
 #include "exec_funcs.h"
 
 void main(SysBase *SysBase)
@@ -73,3 +73,4 @@ void main(SysBase *SysBase)
 	DeleteIORequest((struct IORequest *)io);
 	DeleteMsgPort(mp);
 }
+```

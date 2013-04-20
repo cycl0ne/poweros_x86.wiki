@@ -100,7 +100,7 @@ INPUTS
 		modified by the PutChProc.
 
 EXAMPLE
-
+```CLexer
 	#include "exec_funcs.h"
 	
 	APTR SysBase = NULL;
@@ -136,3 +136,4 @@ EXAMPLE
 		return 0;
 	}
 
+```
