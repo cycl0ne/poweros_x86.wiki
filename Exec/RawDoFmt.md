@@ -101,8 +101,10 @@ INPUTS
 
 EXAMPLE
 
-	va_list lib_RawDoFmt(const char *fmt, va_list ap, void (*PutCh)(char, char**), char* Data);
-
+	#include "exec_funcs.h"
+	
+	APTR SysBase = NULL;
+	
 	void addch(char ch, char** str)
 	{
 		char* p = *str;
@@ -116,12 +118,13 @@ EXAMPLE
 	{
 		va_list vl;
 		va_start(vl,fmt);
-		lib_RawDoFmt(fmt, vl, paddch, buf);
+		RawDoFmt(fmt, vl, paddch, buf);
 		va_end(vl);
 	}
 
-	int main()
+	int main(APTR sysBase)
 	{
+		SysBase = sysBase;
 		char buffer [50];
 		int m = 10;
 		int n = 5;
