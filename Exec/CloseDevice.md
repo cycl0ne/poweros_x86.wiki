@@ -1,4 +1,5 @@
 NAME
+
 	CloseDevice - conclude access to a device
 
 SYNOPSIS

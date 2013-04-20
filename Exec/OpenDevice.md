@@ -32,7 +32,7 @@ SEE ALSO
 	[[CloseDevice]], [[AddDevice]], [[RemDevice]]
 
 EXAMPLE
-```CLexer
+```c
 #include "exec_funcs.h"
 
 void main(SysBase *SysBase)

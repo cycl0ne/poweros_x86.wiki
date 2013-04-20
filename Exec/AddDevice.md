@@ -22,7 +22,7 @@ SEE ALSO
 	[[OpenDevice]], [[CloseDevice]], [[RemDevice]]
 
 EXAMPLE
-```CLexer
+```c
 	#include "exec_funcs.h"
 	
 	APTR SysBase = NULL;
