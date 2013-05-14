@@ -36,7 +36,7 @@ INPUTS
             standard library node data.  This must be at least
             sizeof(struct Library).
 
-   segList - pointer to an SegList (segment list).
+    segList - pointer to an SegList (segment list).
              This is passed to a library's init code, and is used later
              for removing the library from memory.
 
