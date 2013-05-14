@@ -1,6 +1,6 @@
 * [[Home]] Overview of PowerOS
-	* [[Libraries]] What are Libraries
+	* [[Libraries]] What are Libraries?
 		* [[Exec]] The Executive
-	* [[Devices]] What are Devices
+	* [[Devices]] What are Devices?
 		* [[Timer]] Timer Device
-	* [[Handlers]] What are Handlers
+	* [[Handlers]] What are Handlers?

@@ -1,5 +1,5 @@
 * [[Home]] Overview of PowerOS
-	* [[Libraries]] What are Libraries
+	* [[Libraries]] What are Libraries?
 		* [[Exec]] What is Exec?
 			* [[RawDoFmt]]
 
@@ -27,7 +27,7 @@
 			* [[OpenDevice]]
 			* [[CloseDevice]]
 
-	* [[Devices]] What are Devices
-	* [[Handlers]] What are Handlers
+	* [[Devices]] What are Devices?
+	* [[Handlers]] What are Handlers?
 
 
