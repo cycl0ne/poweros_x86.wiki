@@ -1,7 +1,6 @@
 * [[Home]] Overview of PowerOS
 	* [[Libraries]] What are Libraries
 		* [[Exec]] What is Exec?
-		* [[API|API-Exec]] Exec Api Overview
 			* [[RawDoFmt]]
 
 			* [[NewList]]
