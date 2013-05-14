@@ -4,8 +4,8 @@ NAME
 
 SYNOPSIS
 
-	APTR RawDoFmt(STRPTR,APTR,void (*)(),APTR);
 	NextData = RawDoFmt(FormatString, DataStream, PutChProc, PutChData);
+	APTR RawDoFmt(STRPTR,APTR,void (*)(),APTR);
 
 FUNCTION
 
@@ -102,9 +102,9 @@ INPUTS
 EXAMPLE
 ```c
 	#include "exec_funcs.h"
-	
+
 	APTR SysBase = NULL;
-	
+
 	void addch(char ch, char** str)
 	{
 		char* p = *str;

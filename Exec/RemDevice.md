@@ -18,9 +18,9 @@ FUNCTION
 	appropriate to attempt to specifically flush a certain device.
 
 INPUTS
-	
+
 	device - pointer to a device node
 
 SEE ALSO
 
-	[[CloseDevice]], [[AddDevice]], [[RemDevice]]
+	[[CloseDevice]], [[AddDevice]], [[OpenDevice]]
