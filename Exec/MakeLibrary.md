@@ -48,4 +48,6 @@ RESULT
               vector table require more system memory than is
               available, this function will return NULL.
 
+SEE ALSO
 
+	[[DisposeLibrary]]
