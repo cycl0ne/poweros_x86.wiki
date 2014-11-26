@@ -19,4 +19,4 @@ INPUTS
 
 SEE ALSO
 
-	* [ReadArgs](https://github.com/cycl0ne/poweros_x86/wiki/ReadArgs)
+* [ReadArgs](https://github.com/cycl0ne/poweros_x86/wiki/ReadArgs)

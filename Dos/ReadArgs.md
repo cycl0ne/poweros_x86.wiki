@@ -83,4 +83,4 @@ RESULT
 
 SEE ALSO
 
-	* [FreeArgs](https://github.com/cycl0ne/poweros_x86/wiki/FreeArgs)
+* [FreeArgs](https://github.com/cycl0ne/poweros_x86/wiki/FreeArgs)
