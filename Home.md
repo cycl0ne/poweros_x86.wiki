@@ -5,3 +5,4 @@ Welcome to the poweros_x86 wiki!
 * HowTo Page
 * [Git Commands](https://github.com/cycl0ne/poweros_x86/wiki/Git-Commands)
 * [RawDoFmt](https://github.com/cycl0ne/poweros_x86/wiki/RawDoFmt)
+* [ReadArgs](https://github.com/cycl0ne/poweros_x86/wiki/ReadArgs)

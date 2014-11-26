@@ -65,9 +65,11 @@ FUNCTION
 	ReadArgs() returns a struct RDArgs if it succeeds. This serves as an
 	"anchor" to allow FreeArgs() to free the associated memory.
 
-  INPUTS
+INPUTS
+
 	template - formatting string
 	array - array of longwords for results, 1 per template entry
 
-  RESULT
+RESULT
+
 	result  - a struct RDArgs or NULL for failure.
