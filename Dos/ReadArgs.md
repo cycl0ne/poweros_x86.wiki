@@ -18,6 +18,7 @@ FUNCTION
 	their types. A template consists of a list of options. Options are
 	better named in "full" names (for example, "Quick" instead of
 	"Q"). Abbreviations not supported (for example, "Q=Quick").
+	Templates can't be empty.
 
 	Options in the template are separated by commas. To get the results
 	of ReadArgs(), you examine the array of longwords you passed to it
@@ -57,6 +58,12 @@ FUNCTION
 		"foo", "bar", and "qwe". The entry in the array will be a pointer
 		to an array of string pointers, the last of which will be NULL.
 
+		The /M modifier when specified with /N option, this means
+		the argument will take any number of numbers, returning them as
+		an array of numbers. The entry in the array will be a pointer
+		to an array of numbers, the first of which will be the count of
+		numbers present in the array.
+
 		There is an interaction between /M parameter and /A parameter.
 		If there is an unfilled /A parameter after parsing, it will grab
 		a string from the end of a previous /M parameter list to fill the
@@ -73,3 +80,7 @@ INPUTS
 RESULT
 
 	result  - a struct RDArgs or NULL for failure.
+
+SEE ALSO
+
+	* [FreeArgs](https://github.com/cycl0ne/poweros_x86/wiki/FreeArgs)
