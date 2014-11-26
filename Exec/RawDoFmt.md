@@ -24,30 +24,32 @@ INPUTS
 	FormatString - a "C"-language-like NULL terminated format string,
 		with the following supported % options:
 
-	%[flags][width.limit][length]type
+	%[flags][width.precision][length]type
 
 	flags  - supported values are:
 
 		0 - The field will be padded with leading 0's
 		for type X, x, B, b, O, o, u, i and d.
-		The field will be padded with leading spaces
-		for type s.
+		Valid only when width is specified.
+
+		- - Left-justify within the given field boundary.
+		This overrides 0 flag.
 
 	width  - supported values are:
 
 		number - Minimum number of characters to be printed.
 		If the value to be printed is shorter than this number,
-		the result is padded with blank spaces. The value is
-		not truncated even if the result is larger.
+		the result is padded with blank spaces.
 
 		* - The width is not specified in the format string,
 		but as an additional integer value argument preceding
 		the argument that has to be formatted.
 
-	.limit  - (only valid for %s) supported values are:
+	.precision  - supported values are:
 
-		.number - maximum number of characters to
-		output from a string.
+		.number - For type s, maximum number of characters to
+		output from a string. For type X, x, B, b, O, o, u, i and d,
+		minimum number of digits to output.
 
 		. - If the period is specified without an explicit value
 		for precision, 0 is assumed.
@@ -56,10 +58,12 @@ INPUTS
 		but as an additional integer value argument preceding
 		the argument that has to be formatted.
 
+		If precision is specified, it overrides 0 flag.
+
 	length - supported values are:
 
-		l - size of input data becomes long for types d and i
-		(default is int).
+		l - size of input data becomes long	(default is int).
+		ll - size of input data becomes long long.
 
 	type   - supported types are:
 
