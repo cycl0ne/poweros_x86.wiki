@@ -45,7 +45,8 @@ FUNCTION
 
 	/N - Number. This parameter is considered a decimal number, and will
 		be converted by ReadArgs. If an invalid number is specified,
-		an error will be returned. The entry will be the longword number.
+		an error will be returned. The entry will be a pointer to a
+		longword number.
 
 	/A - Required. This keyword must be given a value during command line
 		processing, or an error is returned.
