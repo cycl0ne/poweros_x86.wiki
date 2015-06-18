@@ -1,8 +1,10 @@
 Welcome to the poweros_x86 wiki!
 
 * [Newsblog](https://github.com/cycl0ne/poweros_x86/wiki/NewsBlog)
+
+* [HowTo Page](https://github.com/cycl0ne/poweros_x86/wiki/HowTo)
+
 * [Demopage/Screenshots](https://github.com/cycl0ne/poweros_x86/wiki/Demopage-Screenshots)
-* HowTo Page
 * [Git Commands](https://github.com/cycl0ne/poweros_x86/wiki/Git-Commands)
 * [RawDoFmt](https://github.com/cycl0ne/poweros_x86/wiki/RawDoFmt)
 * [ReadArgs](https://github.com/cycl0ne/poweros_x86/wiki/ReadArgs)
