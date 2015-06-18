@@ -1,1 +1,0 @@
-This page is kept empty at the moment.
